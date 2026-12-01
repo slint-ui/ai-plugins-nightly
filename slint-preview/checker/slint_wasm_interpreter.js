@@ -112,10 +112,13 @@ class WrappedCompiledComp {
         wasm.__wbg_wrappedcompiledcomp_free(ptr, 0);
     }
     /**
+     * @param {string | null} [color_scheme]
      * @returns {RenderedFrame}
      */
-    render() {
-        const ret = wasm.wrappedcompiledcomp_render(this.__wbg_ptr);
+    render(color_scheme) {
+        var ptr0 = isLikeNone(color_scheme) ? 0 : passStringToWasm0(color_scheme, wasm.__wbindgen_malloc, wasm.__wbindgen_realloc);
+        var len0 = WASM_VECTOR_LEN;
+        const ret = wasm.wrappedcompiledcomp_render(this.__wbg_ptr, ptr0, len0);
         if (ret[2]) {
             throw takeFromExternrefTable0(ret[1]);
         }
@@ -569,12 +572,12 @@ function __wbg_get_imports() {
             getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 0, ptr1, true);
         }, arguments); },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 3966, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 3957, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_76546e67f95398aa___convert__closures_____invoke___wasm_bindgen_76546e67f95398aa___JsValue__core_6a51abefd5362b2___result__Result_____wasm_bindgen_76546e67f95398aa___JsError___true_);
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 3757, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 3604, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_76546e67f95398aa___convert__closures_____invoke_______true_);
             return ret;
         },

@@ -29,7 +29,7 @@ export class WrappedCompiledComp {
     private constructor();
     free(): void;
     [Symbol.dispose](): void;
-    render(): RenderedFrame;
+    render(color_scheme?: string | null): RenderedFrame;
 }
 
 /**
