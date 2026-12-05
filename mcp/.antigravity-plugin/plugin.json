@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "slint",
   "displayName": "Slint",
-  "version": "1.20.0-nightly.202612030318",
+  "version": "1.20.0-nightly.202612050316",
   "description": "Write, debug, and preview Slint GUIs for desktop, embedded, and mobile apps",
   "logo": "./icon.svg",
   "suggestedPrompts": [
