@@ -261,8 +261,7 @@ exports.init = init;
  * A font the page loaded through `@font-face` doesn't count:
  * the canvas renderer doesn't consult the CSS font database.
  *
- * Text that was already laid out keeps the font it was shaped with,
- * so register the font before compiling the component that uses it.
+ * Text that's already visible is laid out again with the new font.
  *
  * Throws if the platform isn't initialized yet, or if the data declares no font family.
  * @param {Uint8Array | number[]} data
@@ -572,12 +571,12 @@ function __wbg_get_imports() {
             getDataViewMemory0().setInt32((arg0 >>> 0) + 4 * 0, ptr1, true);
         }, arguments); },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 3963, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 4123, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_76546e67f95398aa___convert__closures_____invoke___wasm_bindgen_76546e67f95398aa___JsValue__core_6a51abefd5362b2___result__Result_____wasm_bindgen_76546e67f95398aa___JsError___true_);
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 3709, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 3731, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_76546e67f95398aa___convert__closures_____invoke_______true_);
             return ret;
         },
