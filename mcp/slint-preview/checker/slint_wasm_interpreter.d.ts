@@ -82,8 +82,7 @@ export function init(): void;
  * A font the page loaded through `@font-face` doesn't count:
  * the canvas renderer doesn't consult the CSS font database.
  *
- * Text that was already laid out keeps the font it was shaped with,
- * so register the font before compiling the component that uses it.
+ * Text that's already visible is laid out again with the new font.
  *
  * Throws if the platform isn't initialized yet, or if the data declares no font family.
  */
