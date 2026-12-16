@@ -1,6 +1,6 @@
 {
   "name": "slint",
-  "version": "1.20.0-nightly.202612150310",
+  "version": "1.20.0-nightly.202612160305",
   "description": "Write, debug, and live-preview Slint GUIs for desktop, embedded, and mobile apps",
   "author": {
     "name": "Slint",
@@ -31,6 +31,16 @@
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/slint-preview/server.mjs",
         "--headless"
+      ]
+    }
+  },
+  "experimental": {
+    "syntaxHighlighting": {
+      "hljsLanguages": [
+        {
+          "id": "slint",
+          "remote": "npm:@slint-ui/highlightjs-slint@1.20.0"
+        }
       ]
     }
   }
