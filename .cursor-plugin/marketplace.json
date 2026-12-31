@@ -1,6 +1,6 @@
 {
   "name": "slint-nightly",
-  "description": "Cursor plugins for building and debugging Slint GUI applications",
+  "description": "Grok Build plugins for building and debugging Slint GUI applications",
   "owner": {
     "name": "Slint",
     "email": "info@slint.dev"
@@ -10,7 +10,7 @@
       "name": "slint",
       "description": "Write and debug Slint GUIs for desktop, embedded, and mobile apps, with access to the Slint documentation",
       "source": "./",
-      "version": "1.20.0-nightly.202612300307",
+      "version": "1.20.0-nightly.202612310319",
       "category": "development",
       "keywords": ["slint", "gui", "ui", "hmi", "declarative", "rust", "cpp", "javascript", "python", "embedded", "mcu", "esp32", "stm32", "desktop", "mobile", "android", "ios"]
     }
