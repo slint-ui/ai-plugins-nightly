@@ -1,6 +1,6 @@
 {
   "name": "slint",
-  "version": "1.20.0-nightly.202612300307",
+  "version": "1.20.0-nightly.202612310319",
   "description": "Write, debug, and live-preview Slint GUIs for desktop, embedded, and mobile apps",
   "author": {
     "name": "Slint",
@@ -26,7 +26,7 @@
       "type": "http",
       "url": "https://docs.slint.dev/mcp"
     },
-    "slint-preview": {
+    "preview": {
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/slint-preview/server.mjs"
